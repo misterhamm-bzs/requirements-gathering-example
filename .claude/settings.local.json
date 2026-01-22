@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills add:*)",
+      "Bash(npx skills:*)",
+      "Bash(dir \"%USERPROFILE%\\\\.claude\\\\skills\")",
+      "Bash(dir \"%APPDATA%\\\\.claude\\\\skills\")",
+      "Bash(where:*)",
+      "Bash(claude skills list:*)",
+      "Bash(dir:*)",
+      "Bash(dir \"%APPDATA%\\\\claude\\\\skills\")",
+      "Bash(dir \"%LOCALAPPDATA%\\\\claude\\\\skills\")",
+      "Bash(findstr:*)"
+    ]
+  }
+}
